@@ -1,3 +1,4 @@
-Auroraprj/web wiki
 
-[Drupal]
+### Proyectos parecidos
+
+- [acquia/lightning](https://github.com/acquia/lightning)
